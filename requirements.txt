@@ -1,0 +1,4 @@
+customtkinter
+send2trash
+google-genai
+pyinstaller
